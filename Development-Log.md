@@ -1,0 +1,2 @@
+2018-10-15 08:30 @Work
+Finished the skeleton paths yesterday. Now I just need to create triangles around them. Best would be to find a smooth curve fit, but the straigth paths would be fine as well. They Can always be updated. I am unsure wheter tho use the limacon for the sweep area, or simply a circle or hexagon. 
